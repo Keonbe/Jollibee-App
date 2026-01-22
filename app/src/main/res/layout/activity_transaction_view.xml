@@ -1,0 +1,787 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".TransactionView"
+    android:orientation="vertical"
+    android:background="#FFFFFF">
+
+    <!-- Header/Navbar Layout-->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:background="@color/RedJollibee"
+        android:padding="12dp"
+        android:gravity="center_vertical">
+
+        <!-- [Header/Navbar] Image Icon -->
+        <ImageView
+            android:id="@+id/imgLogoHeader"
+            android:layout_width="60dp"
+            android:layout_height="60dp"
+            android:src="@drawable/jollibee_2011_logo"
+            android:contentDescription="Jollibee Logo"
+            android:layout_marginEnd="12dp"/>
+
+        <!-- [Header/Navbar] Header 1-->
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Order Now"
+            android:textColor="@color/white"
+            android:textSize="21dp"
+            android:textStyle="bold"/>
+
+        <!-- [Header/Navbar] Logout Button -->
+        <Button
+            android:id="@+id/btnLogout"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="LOGOUT"
+            android:textColor="@color/RedJollibee"
+            android:backgroundTint="@color/white"
+            android:padding="5dp"
+            android:textStyle="bold"
+            android:layout_marginEnd="8dp"
+            android:onClick="OnClickLogoutUser"/>
+
+        <!-- [Header/Navbar] Checkout Button -->
+        <Button
+            android:id="@+id/btnCheckout"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="CHECKOUT"
+            android:textColor="@color/RedJollibee"
+            android:backgroundTint="@color/white"
+            android:padding="5dp"
+            android:textStyle="bold"
+            android:onClick="OnClickCheckout"/>
+
+    </LinearLayout>
+
+    <!-- Products Grid -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:padding="16dp">
+
+        <GridLayout
+            android:id="@+id/gridProducts"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:columnCount="2"
+            android:rowCount="6"
+            android:alignmentMode="alignMargins"
+            android:columnOrderPreserved="false">
+
+            <!-- CHICKEN CATEGORY -->
+            <!-- Item 1 - Chickenjoy -->
+            <androidx.cardview.widget.CardView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:layout_margin="8dp"
+                app:cardCornerRadius="8dp"
+                app:cardElevation="4dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="8dp"
+                    android:gravity="center">
+
+                    <ImageView
+                        android:id="@+id/imgProduct1"
+                        android:layout_width="120dp"
+                        android:layout_height="120dp"
+                        android:src="@drawable/chickenjoy"
+                        android:contentDescription="Chickenjoy"
+                        android:scaleType="centerCrop"/>
+
+                    <TextView
+                        android:id="@+id/tvProduct1Name"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Chickenjoy"
+                        android:textSize="14sp"
+                        android:textStyle="bold"
+                        android:layout_marginTop="8dp"
+                        android:textColor="@color/black"/>
+
+                    <TextView
+                        android:id="@+id/tvProduct1Price"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="₱ 99.00"
+                        android:textSize="16sp"
+                        android:textColor="#DC0000"
+                        android:textStyle="bold"
+                        android:layout_marginTop="4dp"/>
+
+                    <Button
+                        android:id="@+id/btnAddProduct1"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Add to Order"
+                        android:textColor="@color/white"
+                        android:backgroundTint="@color/RedJollibee"
+                        android:layout_marginTop="8dp"
+                        android:padding="8dp"/>
+
+                </LinearLayout>
+
+            </androidx.cardview.widget.CardView>
+
+            <!-- Item 2 - Spicy Chickenjoy -->
+            <androidx.cardview.widget.CardView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:layout_margin="8dp"
+                app:cardCornerRadius="8dp"
+                app:cardElevation="4dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="8dp"
+                    android:gravity="center">
+
+                    <ImageView
+                        android:id="@+id/imgProduct2"
+                        android:layout_width="120dp"
+                        android:layout_height="120dp"
+                        android:src="@drawable/chickenjoy"
+                        android:contentDescription="Spicy Chickenjoy"
+                        android:scaleType="centerCrop"/>
+
+                    <TextView
+                        android:id="@+id/tvProduct2Name"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Spicy Chickenjoy"
+                        android:textSize="14sp"
+                        android:textStyle="bold"
+                        android:layout_marginTop="8dp"
+                        android:textColor="@color/black"/>
+
+                    <TextView
+                        android:id="@+id/tvProduct2Price"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="₱ 105.00"
+                        android:textSize="16sp"
+                        android:textColor="@color/RedJollibee"
+                        android:textStyle="bold"
+                        android:layout_marginTop="4dp"/>
+
+                    <Button
+                        android:id="@+id/btnAddProduct2"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Add to Order"
+                        android:textColor="@color/white"
+                        android:backgroundTint="@color/RedJollibee"
+                        android:layout_marginTop="8dp"
+                        android:padding="8dp"/>
+
+                </LinearLayout>
+
+            </androidx.cardview.widget.CardView>
+
+            <!-- Item 3 - Chicken Bucket -->
+            <androidx.cardview.widget.CardView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:layout_margin="8dp"
+                app:cardCornerRadius="8dp"
+                app:cardElevation="4dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="8dp"
+                    android:gravity="center">
+
+                    <ImageView
+                        android:id="@+id/imgProduct3"
+                        android:layout_width="120dp"
+                        android:layout_height="120dp"
+                        android:src="@drawable/chickensjoy_bucket"
+                        android:contentDescription="Chicken Bucket"
+                        android:scaleType="centerCrop"/>
+
+                    <TextView
+                        android:id="@+id/tvProduct3Name"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Chicken Bucket"
+                        android:textSize="14sp"
+                        android:textStyle="bold"
+                        android:layout_marginTop="8dp"
+                        android:textColor="@color/black"/>
+
+                    <TextView
+                        android:id="@+id/tvProduct3Price"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="₱ 549.00"
+                        android:textSize="16sp"
+                        android:textColor="@color/RedJollibee"
+                        android:textStyle="bold"
+                        android:layout_marginTop="4dp"/>
+
+                    <Button
+                        android:id="@+id/btnAddProduct3"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Add to Order"
+                        android:textColor="@color/white"
+                        android:backgroundTint="@color/RedJollibee"
+                        android:layout_marginTop="8dp"
+                        android:padding="8dp"/>
+
+                </LinearLayout>
+
+            </androidx.cardview.widget.CardView>
+
+            <!-- BURGERS CATEGORY -->
+            <!-- Item 4 - Yumburger -->
+            <androidx.cardview.widget.CardView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:layout_margin="8dp"
+                app:cardCornerRadius="8dp"
+                app:cardElevation="4dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="8dp"
+                    android:gravity="center">
+
+                    <ImageView
+                        android:id="@+id/imgProduct4"
+                        android:layout_width="120dp"
+                        android:layout_height="120dp"
+                        android:src="@drawable/yumburger_png"
+                        android:contentDescription="Yumburger"
+                        android:scaleType="centerCrop"/>
+
+                    <TextView
+                        android:id="@+id/tvProduct4Name"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Yumburger"
+                        android:textSize="14sp"
+                        android:textStyle="bold"
+                        android:layout_marginTop="8dp"
+                        android:textColor="@color/black"/>
+
+                    <TextView
+                        android:id="@+id/tvProduct4Price"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="₱ 45.00"
+                        android:textSize="16sp"
+                        android:textColor="@color/RedJollibee"
+                        android:textStyle="bold"
+                        android:layout_marginTop="4dp"/>
+
+                    <Button
+                        android:id="@+id/btnAddProduct4"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Add to Order"
+                        android:textColor="@color/white"
+                        android:backgroundTint="@color/RedJollibee"
+                        android:layout_marginTop="8dp"
+                        android:padding="8dp"/>
+
+                </LinearLayout>
+
+            </androidx.cardview.widget.CardView>
+
+            <!-- Item 5 - Cheesy Yumburger -->
+            <androidx.cardview.widget.CardView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:layout_margin="8dp"
+                app:cardCornerRadius="8dp"
+                app:cardElevation="4dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="8dp"
+                    android:gravity="center">
+
+                    <ImageView
+                        android:id="@+id/imgProduct5"
+                        android:layout_width="120dp"
+                        android:layout_height="120dp"
+                        android:src="@drawable/cheesy_yumburger_png"
+                        android:contentDescription="Cheesy Yumburger"
+                        android:scaleType="centerCrop"/>
+
+                    <TextView
+                        android:id="@+id/tvProduct5Name"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Cheesy Yumburger"
+                        android:textSize="14sp"
+                        android:textStyle="bold"
+                        android:layout_marginTop="8dp"
+                        android:textColor="@color/black"/>
+
+                    <TextView
+                        android:id="@+id/tvProduct5Price"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="₱ 65.00"
+                        android:textSize="16sp"
+                        android:textColor="@color/RedJollibee"
+                        android:textStyle="bold"
+                        android:layout_marginTop="4dp"/>
+
+                    <Button
+                        android:id="@+id/btnAddProduct5"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Add to Order"
+                        android:textColor="@color/white"
+                        android:backgroundTint="@color/RedJollibee"
+                        android:layout_marginTop="8dp"
+                        android:padding="8dp"/>
+
+                </LinearLayout>
+
+            </androidx.cardview.widget.CardView>
+
+            <!-- Item 6 - Jolly Hotdog -->
+            <androidx.cardview.widget.CardView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:layout_margin="8dp"
+                app:cardCornerRadius="8dp"
+                app:cardElevation="4dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="8dp"
+                    android:gravity="center">
+
+                    <ImageView
+                        android:id="@+id/imgProduct6"
+                        android:layout_width="120dp"
+                        android:layout_height="120dp"
+                        android:src="@drawable/jolly_hotdog_png"
+                        android:contentDescription="Jolly Hotdog"
+                        android:scaleType="centerCrop"/>
+
+                    <TextView
+                        android:id="@+id/tvProduct6Name"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Jolly Hotdog"
+                        android:textSize="14sp"
+                        android:textStyle="bold"
+                        android:layout_marginTop="8dp"
+                        android:textColor="@color/black"/>
+
+                    <TextView
+                        android:id="@+id/tvProduct6Price"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="₱ 60.00"
+                        android:textSize="16sp"
+                        android:textColor="@color/RedJollibee"
+                        android:textStyle="bold"
+                        android:layout_marginTop="4dp"/>
+
+                    <Button
+                        android:id="@+id/btnAddProduct6"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Add to Order"
+                        android:textColor="@color/white"
+                        android:backgroundTint="@color/RedJollibee"
+                        android:layout_marginTop="8dp"
+                        android:padding="8dp"/>
+
+                </LinearLayout>
+
+            </androidx.cardview.widget.CardView>
+
+            <!-- NOODLES CATEGORY -->
+            <!-- Item 7 - Jolly Spaghetti -->
+            <androidx.cardview.widget.CardView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:layout_margin="8dp"
+                app:cardCornerRadius="8dp"
+                app:cardElevation="4dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="8dp"
+                    android:gravity="center">
+
+                    <ImageView
+                        android:id="@+id/imgProduct7"
+                        android:layout_width="120dp"
+                        android:layout_height="120dp"
+                        android:src="@drawable/jolly_spaghetti_png"
+                        android:contentDescription="Jolly Spaghetti"
+                        android:scaleType="centerCrop"/>
+
+                    <TextView
+                        android:id="@+id/tvProduct7Name"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Jolly Spaghetti"
+                        android:textSize="14sp"
+                        android:textStyle="bold"
+                        android:layout_marginTop="8dp"
+                        android:textColor="@color/black"/>
+
+                    <TextView
+                        android:id="@+id/tvProduct7Price"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="₱ 75.00"
+                        android:textSize="16sp"
+                        android:textColor="@color/RedJollibee"
+                        android:textStyle="bold"
+                        android:layout_marginTop="4dp"/>
+
+                    <Button
+                        android:id="@+id/btnAddProduct7"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Add to Order"
+                        android:textColor="@color/white"
+                        android:backgroundTint="@color/RedJollibee"
+                        android:layout_marginTop="8dp"
+                        android:padding="8dp"/>
+
+                </LinearLayout>
+
+            </androidx.cardview.widget.CardView>
+
+            <!-- Item 8 - Palabok -->
+            <androidx.cardview.widget.CardView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:layout_margin="8dp"
+                app:cardCornerRadius="8dp"
+                app:cardElevation="4dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="8dp"
+                    android:gravity="center">
+
+                    <ImageView
+                        android:id="@+id/imgProduct8"
+                        android:layout_width="120dp"
+                        android:layout_height="120dp"
+                        android:src="@drawable/palabok_png"
+                        android:contentDescription="Palabok"
+                        android:scaleType="centerCrop"/>
+
+                    <TextView
+                        android:id="@+id/tvProduct8Name"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Palabok"
+                        android:textSize="14sp"
+                        android:textStyle="bold"
+                        android:layout_marginTop="8dp"
+                        android:textColor="@color/black"/>
+
+                    <TextView
+                        android:id="@+id/tvProduct8Price"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="₱ 85.00"
+                        android:textSize="16sp"
+                        android:textColor="@color/RedJollibee"
+                        android:textStyle="bold"
+                        android:layout_marginTop="4dp"/>
+
+                    <Button
+                        android:id="@+id/btnAddProduct8"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Add to Order"
+                        android:textColor="@color/white"
+                        android:backgroundTint="@color/RedJollibee"
+                        android:layout_marginTop="8dp"
+                        android:padding="8dp"/>
+
+                </LinearLayout>
+
+            </androidx.cardview.widget.CardView>
+
+            <!-- Item 9 - Burger Steak -->
+            <androidx.cardview.widget.CardView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:layout_margin="8dp"
+                app:cardCornerRadius="8dp"
+                app:cardElevation="4dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="8dp"
+                    android:gravity="center">
+
+                    <ImageView
+                        android:id="@+id/imgProduct9"
+                        android:layout_width="120dp"
+                        android:layout_height="120dp"
+                        android:src="@drawable/burger_steak_png"
+                        android:contentDescription="Burger Steak"
+                        android:scaleType="centerCrop"/>
+
+                    <TextView
+                        android:id="@+id/tvProduct9Name"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Burger Steak"
+                        android:textSize="14sp"
+                        android:textStyle="bold"
+                        android:layout_marginTop="8dp"
+                        android:textColor="@color/black"/>
+
+                    <TextView
+                        android:id="@+id/tvProduct9Price"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="₱ 89.00"
+                        android:textSize="16sp"
+                        android:textColor="@color/RedJollibee"
+                        android:textStyle="bold"
+                        android:layout_marginTop="4dp"/>
+
+                    <Button
+                        android:id="@+id/btnAddProduct9"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Add to Order"
+                        android:textColor="@color/white"
+                        android:backgroundTint="@color/RedJollibee"
+                        android:layout_marginTop="8dp"
+                        android:padding="8dp"/>
+
+                </LinearLayout>
+
+            </androidx.cardview.widget.CardView>
+
+            <!-- DESERT & DRINKS CATEGORY -->
+            <!-- Item 10 - Peach Mango Pie -->
+            <androidx.cardview.widget.CardView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:layout_margin="8dp"
+                app:cardCornerRadius="8dp"
+                app:cardElevation="4dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="8dp"
+                    android:gravity="center">
+
+                    <ImageView
+                        android:id="@+id/imgProduct10"
+                        android:layout_width="120dp"
+                        android:layout_height="120dp"
+                        android:src="@drawable/peach_mango_pie"
+                        android:contentDescription="Peach Mango Pie"
+                        android:scaleType="centerCrop"/>
+
+                    <TextView
+                        android:id="@+id/tvProduct10Name"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Peach Mango Pie"
+                        android:textSize="14sp"
+                        android:textStyle="bold"
+                        android:layout_marginTop="8dp"
+                        android:textColor="@color/black"/>
+
+                    <TextView
+                        android:id="@+id/tvProduct10Price"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="₱ 35.00"
+                        android:textSize="16sp"
+                        android:textColor="@color/RedJollibee"
+                        android:textStyle="bold"
+                        android:layout_marginTop="4dp"/>
+
+                    <Button
+                        android:id="@+id/btnAddProduct10"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Add to Order"
+                        android:textColor="@color/white"
+                        android:backgroundTint="@color/RedJollibee"
+                        android:layout_marginTop="8dp"
+                        android:padding="8dp"/>
+
+                </LinearLayout>
+
+            </androidx.cardview.widget.CardView>
+
+            <!-- Item 11 - Sundae -->
+            <androidx.cardview.widget.CardView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:layout_margin="8dp"
+                app:cardCornerRadius="8dp"
+                app:cardElevation="4dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="8dp"
+                    android:gravity="center">
+
+                    <ImageView
+                        android:id="@+id/imgProduct11"
+                        android:layout_width="120dp"
+                        android:layout_height="120dp"
+                        android:src="@drawable/sundae_png"
+                        android:contentDescription="Sundae"
+                        android:scaleType="centerCrop"/>
+
+                    <TextView
+                        android:id="@+id/tvProduct11Name"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Sundae"
+                        android:textSize="14sp"
+                        android:textStyle="bold"
+                        android:layout_marginTop="8dp"
+                        android:textColor="@color/black"/>
+
+                    <TextView
+                        android:id="@+id/tvProduct11Price"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="₱ 30.00"
+                        android:textSize="16sp"
+                        android:textColor="@color/RedJollibee"
+                        android:textStyle="bold"
+                        android:layout_marginTop="4dp"/>
+
+                    <Button
+                        android:id="@+id/btnAddProduct11"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Add to Order"
+                        android:textColor="@color/white"
+                        android:backgroundTint="@color/RedJollibee"
+                        android:layout_marginTop="8dp"
+                        android:padding="8dp"/>
+
+                </LinearLayout>
+
+            </androidx.cardview.widget.CardView>
+
+            <!-- Item 12 - Soda Float -->
+            <androidx.cardview.widget.CardView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:layout_margin="8dp"
+                app:cardCornerRadius="8dp"
+                app:cardElevation="4dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="8dp"
+                    android:gravity="center">
+
+                    <ImageView
+                        android:id="@+id/imgProduct12"
+                        android:layout_width="120dp"
+                        android:layout_height="120dp"
+                        android:src="@drawable/soda_float"
+                        android:contentDescription="Pineapple Juice"
+                        android:scaleType="centerCrop"/>
+
+                    <TextView
+                        android:id="@+id/tvProduct12Name"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Soda Float"
+                        android:textSize="14sp"
+                        android:textStyle="bold"
+                        android:layout_marginTop="8dp"
+                        android:textColor="@color/black"/>
+
+                    <TextView
+                        android:id="@+id/tvProduct12Price"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="₱ 40.00"
+                        android:textSize="16sp"
+                        android:textColor="@color/RedJollibee"
+                        android:textStyle="bold"
+                        android:layout_marginTop="4dp"/>
+
+                    <Button
+                        android:id="@+id/btnAddProduct12"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Add to Order"
+                        android:textColor="@color/white"
+                        android:backgroundTint="@color/RedJollibee"
+                        android:layout_marginTop="8dp"
+                        android:padding="8dp"/>
+
+                </LinearLayout>
+
+            </androidx.cardview.widget.CardView>
+
+        </GridLayout>
+
+    </ScrollView>
+
+</LinearLayout>
